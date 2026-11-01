@@ -1,0 +1,178 @@
+.footer {
+    width: 100%;
+    height: 210px;
+    background-image: url('../../assets/fundo2.jpg');
+    background-size: cover;
+    background-position: center bottom;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 50px 80px 0px;
+    box-sizing: border-box;
+    position: relative;
+}
+
+.container {
+    width: 100%;
+    max-width: 1100px;
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+    gap: 35px;
+    flex-wrap: wrap;
+    z-index: 2;
+}
+
+
+.brandCol {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-width: 140px;
+}
+
+.logoImg {
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.7));
+}
+
+.brandBadge {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: 'Rye', serif;
+    font-size: 13px;
+    color: #F8F9FA;
+    letter-spacing: 1.5px;
+    line-height: 1.3;
+    text-align: center;
+    border-top: 1.5px solid rgba(248, 249, 250, 0.85);
+    border-bottom: 1.5px solid rgba(248, 249, 250, 0.85);
+    padding: 3px 6px;
+    margin-top: 2px;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.9);
+}
+
+.linksCol {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.title {
+    font-family: 'Rye', serif;
+    font-size: 21px;
+    color: #FFFF;
+    margin: 0;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.9);
+    letter-spacing: 0.5px;
+}
+
+.list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.link {
+    color: #F8F9FA;
+    text-decoration: none;
+    font-size: 15px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    transition: color 0.2s ease, transform 0.2s ease;
+    display: inline-block;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+}
+
+.link:hover {
+    color: #F5C542;
+    transform: translateX(4px);
+}
+
+
+.infoCol {
+    display: flex;
+    flex-direction: column;
+    max-width: 460px;
+    gap: 14px;
+    padding-top: 35px;
+}
+
+.description {
+    color: #E2E8F0;
+    font-size: 14px;
+    line-height: 1.55;
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+}
+
+.copyright {
+    color: #CBD5E1;
+    font-size: 12.5px;
+    line-height: 1.5;
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    opacity: 0.9;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+}
+
+.socialContainer {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 4px;
+}
+
+.socialBtn {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background-color: #F5C542;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #1a1309;
+    text-decoration: none;
+    transition: transform 0.2s ease, background-color 0.2s ease, filter 0.2s ease;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.4);
+}
+
+.socialBtn:hover {
+    background-color: #F5C542;
+    transform: translateY(-2px) scale(1.08);
+    filter: brightness(1.1);
+}
+
+.socialIcon {
+    width: 17px;
+    height: 17px;
+}
+
+@media (max-width: 960px) {
+    .footer {
+        padding: 40px 20px 60px 20px;
+    }
+
+    .container {
+        justify-content: center;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .brandCol, .linksCol, .infoCol {
+        align-items: center;
+    }
+
+    .socialContainer {
+        justify-content: center;
+    }
+}

@@ -1,0 +1,50 @@
+.section{
+    width: 100%;
+    min-height: 800px;
+    height: 1300px;
+    background-image: url('../../assets/fundo.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding: 160px 0px 80px 80px;
+}
+
+.textContent{
+    width: 1125px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 50px;
+    padding-left: 50px;
+}
+
+.video{
+    width: 100%;
+    max-width: 1300px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.7);
+    outline: none;
+    margin-bottom: 20px;
+}
+
+.h2{
+    font-family: 'Rye', serif;
+    font-size: 44.5px;
+    color: #F8F9FA;
+    text-shadow: 5px 5px 10px rgba(0, 0, 0, 0.95);
+    line-height: 2;
+}
+
+.p{
+    font-size: 20px;
+    color: #F8F9FA;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.8);
+    width: 100%;
+    text-align: justify;
+}

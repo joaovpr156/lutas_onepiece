@@ -1,0 +1,237 @@
+.section{
+    width: 100%;
+    min-height: 700px;
+    background-image: url('../../assets/manifesto.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding: 80px;
+    position: relative;
+    z-index: 2;
+}
+
+.textContent{
+    width: 1125px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 45px;
+    margin-bottom: 50px;
+    padding-left: 50px;
+}
+
+.h1{
+    font-family: 'Rye', serif;
+    font-size: 45.8px;
+    color: #F8F9FA;
+    text-shadow: 5px 5px 10px rgba(0, 0, 0, 0.95);
+    line-height: 1;
+}
+
+.p{
+    font-size: 20px;
+    color: #F8F9FA;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.8);
+    width: 100%;
+    text-align: justify;
+}
+
+.buttonsContainer{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.topicButton{
+    width: 330px;
+    height: 70px;
+    background-image: url('../../assets/fundobotao.jpg');
+    background-size: 180% 140%;
+    background-position: center;
+    background-repeat: no-repeat;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    font-family: 'Rye', serif;
+    font-size: 30px;
+    font-weight: bold;
+    color: #2b1805;
+    text-shadow: 1px 1px 0 rgba(255, 255, 255, 0.4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 14px;
+    border-radius: 3px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    transition: transform 0.2s ease, filter 0.2s ease, box-shadow 0.2s ease;
+}
+
+.topicButton:hover{
+    transform: translateY(-3px) scale(1.02);
+    filter: brightness(1.1);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.7);
+}
+
+.topicButton:active{
+    transform: translateY(0) scale(0.98);
+}
+
+
+.cardsContainer{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 25px;
+    margin-top: 2;
+    margin-bottom: -220px;
+    position: relative;
+    padding-left: 50px;
+}
+
+.div1, .div2, .div3{
+    flex: 1;
+    max-width: 340px;
+    height: 480px;
+    border-radius: 12px;
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.6);
+    transition: transform 0.3s;
+    background-image: url('../../assets/procurado.jpg');
+    background-size: cover;
+    background-position: center;
+    position: relative; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.div1:hover, .div2:hover, .div3:hover{
+    transform: translateY(-8px);
+}
+
+.j{
+    position: absolute;
+    bottom: 30px;
+    width: 320px;
+    height: auto;
+    filter: drop-shadow(0 10px 15px rgba(0, 0, 0, 0.7));
+    pointer-events: none;
+    transform: translateY(-35px);
+}
+
+.n{
+    position: absolute;
+    bottom: -15px;
+    width: 450px;
+    height: 450px;
+    filter: drop-shadow(0 10px 15px rgba(0, 0, 0, 0.7));
+    pointer-events: none;
+    transform: translateY(-30px);
+}
+
+.k{
+    position: absolute;
+    bottom: 30px;
+    width: 310px;
+    height: auto;
+    filter: drop-shadow(0 10px 15px rgba(0, 0, 0, 0.7));
+    pointer-events: none;
+    transform: translateY(-25px);
+}
+
+.cardButton{
+    position: absolute;
+    bottom: 40px;
+    font-family: 'Rye', serif;
+    font-size: 20px;
+    background-color: #F5C542;
+    color: #011231;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+    transition: transform 0.2s, background-color 0.2s, box-shadow 0.2s;
+    z-index: 10;
+    white-space: nowrap;
+}
+
+.cardButton:hover{
+    background-color: #ffd86b;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.7);
+}
+
+.cardButton:active{
+    transform: translateY(0);
+}
+
+.hoverImg{
+    position: absolute;
+    bottom: 80px;
+    left: 50%;
+    transform: translateX(-50%) translateY(70px) scale(0.8);
+    opacity: 0;
+    pointer-events: none;
+    z-index: 8;
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), opacity 0.35s ease, filter 0.35s ease;
+    filter: drop-shadow(0 12px 22px rgba(0, 0, 0, 0.85));
+    max-height: 280px;
+    max-width: 270px;
+    object-fit: contain;
+}
+
+.imgBlack{
+    max-height: 400px;
+    position: center;
+    display: flex;
+}
+
+.imgFeminismo{
+    max-height: 500px;
+    position: center;
+    display: flex;
+}
+
+.imgCor{
+    max-height: 530px;
+    max-width: 530px;
+}
+
+.cardButton:hover ~ .hoverImg,
+.hoverImg:hover{
+    opacity: 1;
+    transform: translateX(-50%) translateY(0) scale(1);
+    pointer-events: auto;
+}
+
+.div1:has(.cardButton:hover) .hoverImg,
+.div2:has(.cardButton:hover) .hoverImg,
+.div3:has(.cardButton:hover) .hoverImg{
+    opacity: 1;
+    transform: translateX(-50%) translateY(0) scale(1);
+    pointer-events: none;
+}
+
+.j, .n, .k{
+    transition: filter 0.35s ease, opacity 0.35s ease;
+}
+
+.div1:has(.cardButton:hover) .j,
+.div2:has(.cardButton:hover) .n,
+.div3:has(.cardButton:hover) .k{
+    filter: drop-shadow(0 10px 15px rgba(0, 0, 0, 0.7)) brightness(0.4) blur(1px);
+    opacity: 0.1;
+}
+
+
+
