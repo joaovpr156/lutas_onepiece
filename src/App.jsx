@@ -1,22 +1,25 @@
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import './App.css'
 import Header from './componentes/Header'
-import Section1 from './componentes/Section1'
-import Section2 from './componentes/Section2'
 import Footer from './componentes/Footer'
+import Home from './paginas/Home'
+import Lutas from './paginas/Lutas'
+import Dualidade from './paginas/Dualidade'
 
 function App() {
-
   return (
-    <>
-      <Header />
-      <main>
-        <Section1 />
-        <Section2 />
-      </main>
-      <Footer />
-    </>
+    <div className="appContainer">
+      <BrowserRouter>
+        <Header />
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/lutas" element={<Lutas />} />
+          <Route path="/dualidade" element={<Dualidade />} />
+        </Routes>
+        <Footer />
+      </BrowserRouter>
+    </div> 
   )
-
 }
 
 export default App

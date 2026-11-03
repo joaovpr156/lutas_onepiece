@@ -1,6 +1,7 @@
 .footer {
     width: 100%;
-    height: 210px;
+    min-height: 210px;
+    height: auto;
     background-image: url('../../assets/fundo2.jpg');
     background-size: cover;
     background-position: center bottom;
@@ -8,7 +9,7 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 50px 50px 80px 0px;
+    padding: 50px 30px;
     box-sizing: border-box;
     position: relative;
 }
@@ -159,20 +160,44 @@
 
 @media (max-width: 960px) {
     .footer {
-        padding: 40px 20px 60px 20px;
+        padding: 40px 20px;
     }
 
     .container {
         justify-content: center;
         text-align: center;
-        gap: 30px;
+        gap: 25px;
     }
 
     .brandCol, .linksCol, .infoCol {
         align-items: center;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .infoCol {
+        padding-top: 10px;
     }
 
     .socialContainer {
         justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer {
+        padding: 30px 15px;
+    }
+
+    .title {
+        font-size: 19px;
+    }
+
+    .link {
+        font-size: 14px;
+    }
+
+    .description, .copyright {
+        font-size: 12px;
     }
 }

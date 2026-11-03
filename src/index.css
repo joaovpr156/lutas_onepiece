@@ -1,5 +1,17 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    cursor: url('./assets/cursor.png') 0 0, auto;
+}
+
+html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+    cursor: url('./assets/cursor.png') 0 0, auto;
+}
+
+a, button, [role="button"], input[type="button"], input[type="submit"], select {
+    cursor: url('./assets/cursor.png') 0 0, pointer !important;
 }

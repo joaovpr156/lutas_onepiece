@@ -1,0 +1,185 @@
+.section {
+    width: 100%;
+    height: auto;
+    background-image: url('../../../assets/fundo3.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding: 80px;
+    position: relative;
+    z-index: 2;
+}
+
+.textContent {
+    width: 100%;
+    max-width: 1125px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: -50px;
+    padding-left: 50px;
+}
+
+.h2 {
+    position: relative;
+    font-family: 'Rye', serif;
+    font-size: 31px;
+    color: #F8F9FA;
+    text-shadow: 4px 4px 8px rgba(0, 0, 0, 0.95);
+    line-height: 1.2;
+    margin-bottom: 10px;
+}
+
+.p {
+    font-size: 20px;
+    color: #F8F9FA;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.8);
+    width: 100%;
+    text-align: justify;
+    line-height: 1.5;
+}
+
+.contentWrapper {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    margin-top: 30px;
+}
+
+.molduraCol {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.textCol {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding-bottom: 300px;
+}
+
+.phoneWrapper {
+    position: relative;
+    width: 100%;
+    max-width: 450px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    filter: drop-shadow(0 15px 30px rgba(0, 0, 0, 0.8));
+}
+
+.imgMoldura {
+    width: 100%;
+    height: auto;
+    display: block;
+    position: relative;
+    z-index: 3;
+    pointer-events: none;
+}
+
+.videoScreenArea {
+    position: absolute;
+    margin-bottom: 35px;
+    margin-right: 20px;
+    width: 260px;
+    height: 500px;
+    z-index: 6;
+    border-radius: 28px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.videoInsidePhone {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    outline: none;
+    border: none;
+    display: block;
+}
+
+@media (max-width: 1024px) {
+    .section {
+        padding: 60px 30px;
+    }
+    .textContent {
+        padding-left: 0;
+        margin-bottom: 20px;
+    }
+    .h2 {
+        font-size: 26px;
+        text-align: center;
+        width: 100%;
+    }
+    .textCol {
+        padding-bottom: 40px;
+    }
+}
+
+@media (max-width: 860px) {
+    .section {
+        padding: 40px 15px;
+    }
+    .textContent {
+        margin-bottom: 0;
+    }
+    .h2 {
+        font-size: 22px;
+        text-align: center;
+        width: 100%;
+    }
+    .p {
+        font-size: 16px;
+    }
+    .contentWrapper {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+    .textCol {
+        padding-bottom: 0;
+        width: 100%;
+    }
+    .phoneWrapper {
+        max-width: 300px;
+    }
+    .videoScreenArea {
+        width: 173px;
+        height: 333px;
+        margin-bottom: 23px;
+        margin-right: 13px;
+        border-radius: 18px;
+    }
+}
+
+@media (max-width: 400px) {
+    .h2 {
+        font-size: 19px;
+    }
+    .p {
+        font-size: 15px;
+    }
+    .phoneWrapper {
+        max-width: 260px;
+    }
+    .videoScreenArea {
+        width: 150px;
+        height: 289px;
+        margin-bottom: 20px;
+        margin-right: 11px;
+        border-radius: 16px;
+    }
+}

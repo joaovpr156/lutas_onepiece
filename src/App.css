@@ -1,4 +1,25 @@
+body {
+  cursor: url('./assets/cursor.png') 0 0, auto;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+.appContainer {
+  width: 100%;
+  max-width: 100%;
+  min-height: 1070px;
+  display: flex;
+  flex-direction: column;
+  overflow-x: hidden;
+}
+
 main {
   width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
   background-color: #12377D;
+  flex: 1;
 }

@@ -5,12 +5,10 @@ function Footer() {
     return (
         <footer className={Styles.footer}>
             <div className={Styles.container}>
-                {/* Coluna 1: Logo e Marca */}
                 <div className={Styles.brandCol}>
                     <img src={Caveira} alt="Logo Lucha & Liberdade" className={Styles.logoImg} />
                 </div>
 
-                {/* Coluna 2: Links Úteis */}
                 <div className={Styles.linksCol}>
                     <h3 className={Styles.title}>Links Úteis</h3>
                     <ul className={Styles.list}>
@@ -20,7 +18,6 @@ function Footer() {
                     </ul>
                 </div>
 
-                {/* Coluna 3: Sobre o Projeto */}
                 <div className={Styles.linksCol}>
                     <h3 className={Styles.title}>Sobre o Projeto</h3>
                     <ul className={Styles.list}>
@@ -30,7 +27,6 @@ function Footer() {
                     </ul>
                 </div>
 
-                {/* Coluna 4: Descrição, Copyright e Redes Sociais */}
                 <div className={Styles.infoCol}>
                     <p className={Styles.description}>
                         Projeto educativo focado na conscientização e no combate às opressões, unindo histórias de liberdade com dados da nossa realidade.

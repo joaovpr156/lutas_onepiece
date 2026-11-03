@@ -1,0 +1,196 @@
+.section {
+    width: 100%;
+    height: auto;
+    background-image: url('../../../assets/fundo.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding: 80px;
+    position: relative;
+    z-index: 3;
+}
+
+.textContent {
+    width: 100%;
+    max-width: 1125px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+    margin-bottom: 50px;
+    padding-left: 50px;
+}
+
+.h1 {
+    position: relative;
+    margin-top: -170px; 
+    font-family: 'Rye', serif;
+    font-size: 38.7px;
+    color: #F8F9FA;
+    text-shadow: 5px 5px 10px rgba(0, 0, 0, 0.95);
+    line-height: 1;
+    z-index: 5;
+}
+
+.p {
+    font-size: 20px;
+    color: #F8F9FA;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.8);
+    width: 100%;
+    text-align: justify;
+    line-height: 1.5;
+}
+
+.contentWrapper {
+    width: 100%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 2px;
+    z-index: 5;
+}
+
+.imageCol {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.imgFem {
+    width: 100%;
+    max-width: 1500px;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.85);
+    object-fit: cover;
+    display: block;
+}
+
+.textCol {
+    position: absolute;
+    left: 0%;
+    right: 50;
+    top: 50%;
+    transform: translateY(-50%);
+    max-width: 550px;
+    height: 100%;
+    padding: 26px;
+    background: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(4px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.textCol .p {
+    font-size: 17.3px;
+    line-height: 1.7;
+    margin: 0;
+    line-height: 1.6;
+}
+
+.linksWrapper {
+    width: 100%;
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.linksWrapper .p {
+    width: auto;
+    height: auto;
+    font-size: 18px;
+    margin: 0;
+    line-height: 1.6;
+}
+
+.linkFonte {
+    color: #ffff;
+    font-size: 16px;
+    text-decoration: underline;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.9);
+    transition: color 0.2s ease, opacity 0.2s ease;
+    cursor: pointer;
+    width: fit-content;
+    margin: 0;
+}
+
+.linkFonte:hover {
+    color: #ffd700;
+    opacity: 0.9;
+}
+
+@media (max-width: 1024px) {
+    .section {
+        padding: 60px 30px;
+    }
+    .textContent {
+        padding-left: 0;
+    }
+    .h1 {
+        margin-top: -80px;
+        font-size: 32px;
+    }
+}
+
+@media (max-width: 860px) {
+    .section {
+        padding: 40px 15px;
+    }
+    .h1 {
+        margin-top: 0;
+        font-size: 26px;
+        text-align: center;
+        width: 100%;
+    }
+    .p {
+        font-size: 16px;
+    }
+    .contentWrapper {
+        flex-direction: column;
+        align-items: center;
+    }
+    .textCol {
+        position: relative;
+        left: auto;
+        right: auto;
+        top: auto;
+        transform: none;
+        width: 100%;
+        max-width: 100%;
+        margin-top: 15px;
+        padding: 18px;
+    }
+    .textCol .p {
+        font-size: 15px;
+    }
+    .linksWrapper {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .h1 {
+        font-size: 22px;
+    }
+    .p {
+        font-size: 15px;
+    }
+    .linkFonte {
+        font-size: 14px;
+    }
+}
+
