@@ -5,7 +5,10 @@ function SectionL4() {
     return (
         <section className={Styles.section}>
             <div className={Styles.textContent}>
-                <h1 className={Styles.h1}>A Luta pela Liberdade: LGBTQIAPN+</h1>
+                <h1 className={Styles.h1}>A Luta pela Liberdade: Movimento LGBTQIAPN+</h1>
+                <p className={Styles.subtitulo}>
+                    A celebração da diversidade e o combate ao preconceito rompem barreiras históricas, exigindo amor livre, respeito e plenos direitos civis para toda a comunidade.
+                </p>
                 
                 <div className={Styles.contentWrapper}>
                     <div className={Styles.imageCol}>
@@ -23,14 +26,22 @@ function SectionL4() {
                 </div>
 
                 <div className={Styles.linksWrapper}>
-                    <p className={Styles.p}>Fontes:</p>
+                    <span className={Styles.fontesLabel}>Fontes:</span>
                     <a 
                         className={Styles.linkFonte} 
                         href="https://grupogaydabahia.com.br/wp-content/uploads/2026/01/RELEASE-Mortes-Violentas-de-LGBT%5EM%5EJ-2025-GGB.pdf" 
                         target="_blank" 
                         rel="noopener noreferrer"
                     >
-                        Relatório do Grupo Gay da Bahia (GGB - 2025)
+                        Grupo Gay da Bahia (GGB) - Relatório de Mortes Violentas de LGBT+ (2025)
+                    </a>
+                    <a 
+                        className={Styles.linkFonte} 
+                        href="https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2023-05/pesquisa-revela-dados-sobre-violencia-contra-populacao-lgbtqia" 
+                        target="_blank" 
+                        rel="noopener noreferrer"
+                    >
+                        Agência Brasil - Panorama e Dados sobre Direitos LGBTQIAPN+ no Brasil
                     </a>
                 </div>
             </div>
@@ -39,4 +50,3 @@ function SectionL4() {
 }
 
 export default SectionL4
-

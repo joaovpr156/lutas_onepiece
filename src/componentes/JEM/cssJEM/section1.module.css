@@ -1,0 +1,110 @@
+.section {
+    width: 100%;
+    min-height: max(700px, calc(100vh - 300px));
+    height: auto;
+    background-image: url('../../../assets/manifesto.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 80px 20px;
+    position: relative;
+    z-index: 2;
+    box-sizing: border-box;
+}
+
+.textContent {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 0;
+    padding-left: 0;
+    margin-top: 0;
+    box-sizing: border-box;
+}
+
+.h1 {
+    position: relative;
+    font-family: 'Rye', serif;
+    font-size: 38px;
+    color: #F8F9FA;
+    text-shadow: 5px 5px 10px rgba(0, 0, 0, 0.95);
+    line-height: 1.2;
+    text-align: center;
+    width: 100%;
+    margin: 0 0 10px 0;
+    padding: 0;
+}
+
+.p {
+    font-size: 18px;
+    color: #F8F9FA;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.8);
+    width: 100%;
+    max-width: 1000px;
+    text-align: justify;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.video {
+    width: 100%;
+    max-width: 1000px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.7);
+    outline: none;
+    margin: 0 auto;
+    display: block;
+}
+
+@media (max-width: 1024px) {
+    .section {
+        padding: 60px 15px;
+        min-height: max(550px, calc(100vh - 255px));
+    }
+
+    .h1 {
+        font-size: 30px;
+    }
+
+    .textContent {
+        gap: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .section {
+        padding: 50px 15px;
+        min-height: auto;
+    }
+
+    .h1 {
+        font-size: 24px;
+    }
+
+    .textContent {
+        gap: 15px;
+    }
+
+    .video {
+        border-radius: 8px;
+    }
+}
+
+@media (max-width: 480px) {
+    .section {
+        padding: 35px 10px;
+    }
+
+    .h1 {
+        font-size: 20px;
+    }
+}
+

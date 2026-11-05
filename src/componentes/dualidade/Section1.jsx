@@ -7,17 +7,15 @@ function Section1() {
         <section className={Styles.section}>
             <div className={Styles.textContent}>
                 <h1 className={Styles.h1}>A Luta pela Liberdade: Além dos Mares</h1>
-                <p className={Styles.p}>
-                    One Piece vai muito além de piratas e aventuras. Por trás de suas histórias, encontramos conflitos, injustiças e 
-                    batalhas que também fazem parte da nossa sociedade. Explore as conexões entre a obra e o mundo real e descubra como a ficção pode nos ajudar a compreender a realidade.
+                <p className={Styles.subtitulo}>
+                    One Piece vai muito além de piratas e aventuras. Por trás de suas histórias, encontramos conflitos, injustiças e batalhas que também fazem parte da nossa sociedade. Explore as conexões entre a ficção e o mundo real e compreenda a profundidade dessa obra.
                 </p>
 
                 <div className={Styles.contentWrapper}>
                     <div className={Styles.textCol}>
-                        <h2 className={Styles.h2}> Raízes, Resistência & Liberdade </h2>
+                        <h2 className={Styles.h2}>Raízes, Resistência &amp; Liberdade</h2>
                         <p className={Styles.p}>
-                            One Piece transcende a ficção ao se conectar diretamente com a ancestralidade e as lutas históricas dos povos marginalizados. Desde as raízes brasileiras e indígenas atribuídas a Luffy e ao mito de Joy Boy, até o ato revolucionário de 
-                            Fisher Tiger quebrando as correntes da escravidão em Mary Geoise, a obra deixa claro de qual lado da história o bando está: caminhando lado a lado com negros, pessoas LGBTQIAPN+ e os povos oprimidos pelo sistema — e nunca com os privilégios da burguesia e dos Dragões Celestiais.
+                            One Piece transcende a ficção ao se conectar diretamente com a ancestralidade e as lutas históricas dos povos marginalizados. Desde as raízes brasileiras e indígenas atribuídas a Luffy e ao mito de Joy Boy, até o ato revolucionário de Fisher Tiger quebrando as correntes da escravidão em Mary Geoise, a obra deixa claro de qual lado da história o bando está: caminhando lado a lado com negros, pessoas LGBTQIAPN+ e os povos oprimidos pelo sistema — e nunca com os privilégios da burguesia e dos Dragões Celestiais.
                         </p>
                     </div>
 
@@ -39,6 +37,8 @@ function Section1() {
                             </div>
                         </div>
                     </div>
+
+                    <div className={Styles.rightCol}></div>
                 </div>
             </div>
         </section>

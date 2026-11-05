@@ -8,8 +8,9 @@ function Section3() {
             <div className={Styles.textContent}>
                 <div className={Styles.contentWrapper}>
                     <div className={Styles.textCol}>
-                        <h2 className={Styles.h2}> Lições Sobre os Nossos Direitos </h2>
+                        <h2 className={Styles.h2}>Lições Sobre os Nossos Direitos</h2>
                         <p className={Styles.p}>
+                            A jornada através das ilhas e dos conflitos de One Piece nos ensina que direitos não são concessões benevolentes dos governantes, mas conquistas históricas arrancadas através de mobilização e resistência. Cada comunidade que recupera sua voz contra a tirania dos Dragões Celestiais demonstra que a consciência crítica e a solidariedade são as armas mais poderosas contra qualquer opressão.
                         </p>
                     </div>
 
@@ -31,6 +32,8 @@ function Section3() {
                             </div>
                         </div>
                     </div>
+
+                    <div className={Styles.rightCol}></div>
                 </div>
             </div>
         </section>

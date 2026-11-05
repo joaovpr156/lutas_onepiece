@@ -1,7 +1,6 @@
 .footer {
     width: 100%;
-    min-height: 210px;
-    height: auto;
+    height: 200px;
     background-image: url('../../assets/fundo2.jpg');
     background-size: cover;
     background-position: center bottom;
@@ -9,66 +8,48 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 50px 30px;
+    padding: 15px 20px;
     box-sizing: border-box;
     position: relative;
 }
 
 .container {
     width: 100%;
-    max-width: 1100px;
+    max-width: 1000px;
+    height: 100%;
     display: flex;
     justify-content: space-between;
-    align-items:center;
-    gap: 35px;
-    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+    box-sizing: border-box;
     z-index: 2;
 }
 
-
 .brandCol {
     display: flex;
-    flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 6px;
-    min-width: 140px;
+    flex-shrink: 0;
 }
 
 .logoImg {
-    width: auto;
-    height: auto;
+    width: 100px;
+    height: 100px;
     object-fit: contain;
-    filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.7));
-}
-
-.brandBadge {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    font-family: 'Rye', serif;
-    font-size: 13px;
-    color: #F8F9FA;
-    letter-spacing: 1.5px;
-    line-height: 1.3;
-    text-align: center;
-    border-top: 1.5px solid rgba(248, 249, 250, 0.85);
-    border-bottom: 1.5px solid rgba(248, 249, 250, 0.85);
-    padding: 3px 6px;
-    margin-top: 2px;
-    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.9);
+    filter: drop-shadow(0 2px 5px rgba(0, 0, 0, 0.7));
 }
 
 .linksCol {
     display: flex;
     flex-direction: column;
-    gap: 14px;
+    gap: 6px;
+    flex-shrink: 0;
 }
 
 .title {
     font-family: 'Rye', serif;
-    font-size: 21px;
-    color: #FFFF;
+    font-size: 16px;
+    color: #FFFFFF;
     margin: 0;
     text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.9);
     letter-spacing: 0.5px;
@@ -80,13 +61,13 @@
     margin: 0;
     display: flex;
     flex-direction: column;
-    gap: 8px;
+    gap: 4px;
 }
 
 .link {
     color: #F8F9FA;
     text-decoration: none;
-    font-size: 15px;
+    font-size: 13px;
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     transition: color 0.2s ease, transform 0.2s ease;
     display: inline-block;
@@ -95,31 +76,31 @@
 
 .link:hover {
     color: #F5C542;
-    transform: translateX(4px);
+    transform: translateX(3px);
 }
-
 
 .infoCol {
     display: flex;
     flex-direction: column;
-    max-width: 460px;
-    gap: 14px;
-    padding-top: 35px;
+    max-width: 380px;
+    gap: 6px;
+    justify-content: center;
 }
 
 .description {
     color: #E2E8F0;
-    font-size: 14px;
-    line-height: 1.55;
+    font-size: 12px;
+    line-height: 1.35;
     margin: 0;
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+    text-align: justify;
 }
 
 .copyright {
     color: #CBD5E1;
-    font-size: 12.5px;
-    line-height: 1.5;
+    font-size: 11px;
+    line-height: 1.3;
     margin: 0;
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     opacity: 0.9;
@@ -129,13 +110,13 @@
 .socialContainer {
     display: flex;
     align-items: center;
-    gap: 12px;
-    margin-top: 4px;
+    gap: 8px;
+    margin-top: 2px;
 }
 
 .socialBtn {
-    width: 32px;
-    height: 32px;
+    width: 26px;
+    height: 26px;
     border-radius: 50%;
     background-color: #F5C542;
     display: flex;
@@ -144,7 +125,7 @@
     color: #1a1309;
     text-decoration: none;
     transition: transform 0.2s ease, background-color 0.2s ease, filter 0.2s ease;
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.4);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
 }
 
 .socialBtn:hover {
@@ -154,29 +135,70 @@
 }
 
 .socialIcon {
-    width: 17px;
-    height: 17px;
+    width: 14px;
+    height: 14px;
 }
 
-@media (max-width: 960px) {
+@media (max-width: 1024px) {
     .footer {
-        padding: 40px 20px;
+        height: 170px;
+        padding: 10px 15px;
     }
 
     .container {
-        justify-content: center;
-        text-align: center;
-        gap: 25px;
+        gap: 15px;
     }
 
-    .brandCol, .linksCol, .infoCol {
+    .logoImg {
+        width: 60px;
+        height: 60px;
+    }
+
+    .title {
+        font-size: 14px;
+    }
+
+    .link {
+        font-size: 12px;
+    }
+
+    .infoCol {
+        max-width: 320px;
+    }
+
+    .description {
+        font-size: 11px;
+    }
+
+    .copyright {
+        font-size: 10px;
+    }
+}
+
+@media (max-width: 768px) {
+    .footer {
+        height: auto;
+        min-height: 140px;
+        padding: 20px 15px;
+    }
+
+    .container {
+        flex-wrap: wrap;
+        justify-content: center;
+        text-align: center;
+        gap: 16px;
+    }
+
+    .brandCol,
+    .linksCol,
+    .infoCol {
         align-items: center;
         width: 100%;
         max-width: 100%;
     }
 
-    .infoCol {
-        padding-top: 10px;
+    .description {
+        text-align: center;
     }
 
     .socialContainer {
@@ -186,18 +208,20 @@
 
 @media (max-width: 480px) {
     .footer {
-        padding: 30px 15px;
+        min-height: 120px;
+        padding: 15px 10px;
     }
 
     .title {
-        font-size: 19px;
+        font-size: 13px;
     }
 
     .link {
-        font-size: 14px;
+        font-size: 11px;
     }
 
-    .description, .copyright {
-        font-size: 12px;
+    .description,
+    .copyright {
+        font-size: 10px;
     }
 }

@@ -6,6 +6,10 @@ function SectionL2() {
         <section className={Styles.section}>
             <div className={Styles.textContent}>
                 <h1 className={Styles.h1}>A Luta pela Liberdade: Movimento Feminino Popular</h1>
+                <p className={Styles.subtitulo}>
+                    A bravura e resistência das mulheres pelo direito de existir e liderar encontram eco na realidade, enfrentando a violência de gênero e construindo a emancipação popular.
+                </p>
+
                 <div className={Styles.contentWrapper}>
                     <div className={Styles.imageCol}>
                         <img className={Styles.imgFem} src={FemImg} alt="Movimento Feminino Popular" />
@@ -20,7 +24,7 @@ function SectionL2() {
                 </div>
 
                 <div className={Styles.linksWrapper}>
-                    <p className={Styles.p}>Fontes:</p> 
+                    <span className={Styles.fontesLabel}>Fontes:</span>
                     <a 
                         className={Styles.linkFonte} 
                         href="https://movimentofemininopopular.com.br/apresentacao/" 
@@ -35,7 +39,7 @@ function SectionL2() {
                         target="_blank" 
                         rel="noopener noreferrer"
                     >
-                        Anuário Brasileiro de Segurança Pública (2024)
+                        Anuário Brasileiro de Segurança Pública (FBSP)
                     </a>
                     <a 
                         className={Styles.linkFonte} 
@@ -43,7 +47,7 @@ function SectionL2() {
                         target="_blank" 
                         rel="noopener noreferrer"
                     >
-                        Sobre o relatório global da ONU Mulheres de 2023
+                        ONU Mulheres - Relatório Global de Violência de Gênero
                     </a>
                 </div>
             </div>

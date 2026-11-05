@@ -5,7 +5,10 @@ function SectionL3() {
     return (
         <section className={Styles.section}>
             <div className={Styles.textContent}>
-                <h1 className={Styles.h1}>A Luta pela Liberdade: Movimento TRANS (ANTRA)</h1>
+                <h1 className={Styles.h1}>A Luta pela Liberdade: Movimento Trans (ANTRA)</h1>
+                <p className={Styles.subtitulo}>
+                    A afirmação corajosa da própria identidade nos mares reflete a resistência diária de pessoas trans e travestis pelo direito fundamental à vida, respeito e dignidade.
+                </p>
                 
                 <div className={Styles.contentWrapper}>
                     <div className={Styles.imageCol}>
@@ -25,14 +28,22 @@ function SectionL3() {
                 </div>
 
                 <div className={Styles.linksWrapper}>
-                    <p className={Styles.p}>Fontes:</p>
+                    <span className={Styles.fontesLabel}>Fontes:</span>
+                    <a 
+                        className={Styles.linkFonte} 
+                        href="https://antrabrasil.org/" 
+                        target="_blank" 
+                        rel="noopener noreferrer"
+                    >
+                        Portal ANTRA - Associação Nacional de Travestis e Transexuais
+                    </a>
                     <a 
                         className={Styles.linkFonte} 
                         href="https://www.cnnbrasil.com.br/nacional/assassinatos-de-pessoas-transexuais-aumentaram-mais-de-10-em-2023/" 
                         target="_blank" 
                         rel="noopener noreferrer"
                     >
-                        CNN Brasil (Dossiê 2023)
+                        CNN Brasil - Dossiê de Assassinatos de Pessoas Trans
                     </a>
                     <a 
                         className={Styles.linkFonte} 
@@ -40,15 +51,7 @@ function SectionL3() {
                         target="_blank" 
                         rel="noopener noreferrer"
                     >
-                        Poder360 (Estatísticas e recortes demográficos)
-                    </a>
-                    <a 
-                        className={Styles.linkFonte} 
-                        href="https://antrabrasil.org/" 
-                        target="_blank" 
-                        rel="noopener noreferrer"
-                    >
-                        Portal ANTRA
+                        Poder360 - Estatísticas e Recortes Demográficos da População Trans
                     </a>
                 </div>
             </div>
@@ -57,4 +60,3 @@ function SectionL3() {
 }
 
 export default SectionL3
-

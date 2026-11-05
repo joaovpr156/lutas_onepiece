@@ -7,6 +7,13 @@ function Section4() {
         <section className={Styles.section}>
             <div className={Styles.textContent}>
                 <div className={Styles.contentWrapper}>
+                    <div className={Styles.textCol}>
+                        <h2 className={Styles.h2}>Manipulação dos Fatos e Criação de Narrativas</h2>
+                        <p className={Styles.p}>
+                            O controle da informação pelo Governo Mundial, personificado pela censura ao Século Perdido e pela propaganda nos jornais de Morgans, encontra paralelo direto na desinformação contemporânea. A manipulação de dados e a distorção midiática operam para criminalizar movimentos sociais e apagar as violências cometidas pelas classes dominantes.
+                        </p>
+                    </div>
+
                     <div className={Styles.molduraCol}>
                         <div className={Styles.phoneWrapper}>
                             <img 
@@ -26,11 +33,7 @@ function Section4() {
                         </div>
                     </div>
 
-                    <div className={Styles.textCol}>
-                        <h2 className={Styles.h2}>Manipulação dos Fatos e Criação de Narrativas</h2>
-                        <p className={Styles.p}>
-                        </p>
-                    </div>
+                    <div className={Styles.rightCol}></div>
                 </div>
             </div>
         </section>

@@ -5,10 +5,9 @@ function SectionL1() {
     return (
         <section className={Styles.section}>
             <div className={Styles.textContent}>
-                <h1 className={Styles.h1}>A Luta pela Liberdade: Blacks Lives Matter</h1>
-                <p className={Styles.ph1}>
-                    Assim como Luffy e os Chapéus de Palha travam batalhas em busca da liberdade das pessoas, essa luta também existe na vida real.   
-                    Pessoas vão nas ruas recorrentemente lutar por seus direitos e por seu desejo de viver em um mundo onde não são taxados como minorias.
+                <h1 className={Styles.h1}>A Luta pela Liberdade: Black Lives Matter</h1>
+                <p className={Styles.subtitulo}>
+                    Assim como Luffy e o bando dos Chapéus de Palha travam batalhas pela liberdade, essa luta vive na realidade contra o racismo estrutural e a violência sistêmica.
                 </p>
 
                 <div className={Styles.contentWrapper}>
@@ -26,13 +25,22 @@ function SectionL1() {
                 </div>
 
                 <div className={Styles.linksWrapper}>
+                    <span className={Styles.fontesLabel}>Fontes:</span>
                     <a 
                         className={Styles.linkFonte} 
                         href="https://g1.globo.com/mundo/noticia/2020/05/31/entenda-os-protestos-nos-eua-apos-a-morte-do-ex-seguranca-negro-george-floyd.ghtml" 
                         target="_blank" 
                         rel="noopener noreferrer"
                     >
-                        Fonte: G1 - Globo
+                        G1 - Entenda os Protestos e o Histórico do Black Lives Matter
+                    </a>
+                    <a 
+                        className={Styles.linkFonte} 
+                        href="https://www.bbc.com/portuguese/internacional-52877546" 
+                        target="_blank" 
+                        rel="noopener noreferrer"
+                    >
+                        BBC News Brasil - As Raízes e o Impacto Global do Movimento Negro
                     </a>
                 </div>
             </div>
