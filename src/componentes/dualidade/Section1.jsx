@@ -1,6 +1,7 @@
 import Styles from './cssDualidade/section1.module.css'
 import MolduraCelular from '../../assets/dualidades/molduracelular.png'
 import Video1 from '../../assets/dualidades/Video1.mp4'
+import Escravidao from '../../assets/escravidao.png'
 
 function Section1() {
     return (
@@ -11,15 +12,13 @@ function Section1() {
                     One Piece vai muito além de piratas e aventuras. Por trás de suas histórias, encontramos conflitos, injustiças e batalhas que também fazem parte da nossa sociedade. Explore as conexões entre a ficção e o mundo real e compreenda a profundidade dessa obra.
                 </p>
 
-                <div className={Styles.contentWrapper}>
-                    <div className={Styles.textCol}>
-                        <h2 className={Styles.h2}>Raízes, Resistência &amp; Liberdade</h2>
-                        <p className={Styles.p}>
-                            One Piece transcende a ficção ao se conectar diretamente com a ancestralidade e as lutas históricas dos povos marginalizados. Desde as raízes brasileiras e indígenas atribuídas a Luffy e ao mito de Joy Boy, até o ato revolucionário de Fisher Tiger quebrando as correntes da escravidão em Mary Geoise, a obra deixa claro de qual lado da história o bando está: caminhando lado a lado com negros, pessoas LGBTQIAPN+ e os povos oprimidos pelo sistema — e nunca com os privilégios da burguesia e dos Dragões Celestiais.
-                        </p>
-                    </div>
-
-                    <div className={Styles.molduraCol}>
+                <div className={Styles.bannerContainer}>
+                    <img 
+                        className={Styles.imgEscravidao} 
+                        src={Escravidao} 
+                        alt="Escravidão e resistência em One Piece" 
+                    />
+                    <div className={Styles.phoneOverlay}>
                         <div className={Styles.phoneWrapper}>
                             <img 
                                 className={Styles.imgMoldura} 
@@ -37,8 +36,6 @@ function Section1() {
                             </div>
                         </div>
                     </div>
-
-                    <div className={Styles.rightCol}></div>
                 </div>
             </div>
         </section>
