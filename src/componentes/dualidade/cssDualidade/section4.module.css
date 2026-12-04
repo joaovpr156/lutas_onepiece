@@ -114,6 +114,40 @@
 
 .rightCol {
     width: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.highlightBox {
+    width: 100%;
+    background-image: linear-gradient(rgba(245, 228, 195, 0.42), rgba(245, 228, 195, 0.42)), url('../../../assets/fundobotao.jpg');
+    background-size: 200% 240%;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 12px;
+    border: 2px solid #2b1805;
+    padding: 22px;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.8);
+    box-sizing: border-box;
+}
+
+.highlightTitle {
+    font-family: 'Rye', serif;
+    font-size: 20px;
+    color: #2b1805;
+    margin: 0 0 10px 0;
+    text-shadow: 1px 1px 0 rgba(255, 255, 255, 0.4);
+}
+
+.highlightText {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 14.5px;
+    font-weight: 600;
+    color: #1a0f04;
+    text-shadow: 0 1px 0 rgba(255, 245, 225, 0.55);
+    line-height: 1.55;
+    text-align: justify;
+    margin: 0;
 }
 
 @media (max-width: 960px) {

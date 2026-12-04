@@ -53,7 +53,8 @@
     white-space: nowrap;
 }
 
-.link:hover{
+.link:hover,
+.activeLink{
     color: #F5C542;
     transform: translateY(-2px);
 }

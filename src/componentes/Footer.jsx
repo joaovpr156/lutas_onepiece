@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import Styles from './css/footer.module.css'
 import Caveira from '../assets/caveira_header.png'
 
@@ -6,24 +7,26 @@ function Footer() {
         <footer className={Styles.footer}>
             <div className={Styles.container}>
                 <div className={Styles.brandCol}>
-                    <img src={Caveira} alt="Logo Lucha & Liberdade" className={Styles.logoImg} />
+                    <Link to="/" aria-label="Voltar ao início">
+                        <img src={Caveira} alt="Logo Lutas & Liberdade" className={Styles.logoImg} />
+                    </Link>
                 </div>
 
                 <div className={Styles.linksCol}>
                     <h3 className={Styles.title}>Links Úteis</h3>
                     <ul className={Styles.list}>
-                        <li><a href="#temas" className={Styles.link}>Temas</a></li>
-                        <li><a href="#estatisticas" className={Styles.link}>Estatísticas</a></li>
-                        <li><a href="#denuncias" className={Styles.link}>Denúncias</a></li>
+                        <li><Link to="/racismo" className={Styles.link}>Racismo &amp; Escravidão</Link></li>
+                        <li><Link to="/feminismo" className={Styles.link}>Misoginia &amp; Machismo</Link></li>
+                        <li><Link to="/homofobia" className={Styles.link}>Homofobia &amp; Transfobia</Link></li>
                     </ul>
                 </div>
 
                 <div className={Styles.linksCol}>
-                    <h3 className={Styles.title}>Sobre o Projeto</h3>
+                    <h3 className={Styles.title}>Navegação</h3>
                     <ul className={Styles.list}>
-                        <li><a href="#sobre" className={Styles.link}>Quem Somos</a></li>
-                        <li><a href="#contato" className={Styles.link}>Contato</a></li>
-                        <li><a href="#apoio" className={Styles.link}>Apoio</a></li>
+                        <li><Link to="/jem" className={Styles.link}>JEM &amp; Denúncias</Link></li>
+                        <li><Link to="/lutas" className={Styles.link}>Movimentos &amp; Dados</Link></li>
+                        <li><Link to="/herois" className={Styles.link}>Heróis da Realidade</Link></li>
                     </ul>
                 </div>
 

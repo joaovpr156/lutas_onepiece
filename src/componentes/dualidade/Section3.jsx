@@ -1,28 +1,32 @@
-import Styles from './cssDualidade/section3.module.css'
+import Styles from './cssDualidade/section1.module.css'
 import MolduraCelular from '../../assets/dualidades/molduracelular.png'
 import Video3 from '../../assets/dualidades/Video3.mp4'
+import Misoginia from '../../assets/misoginia.png'
 
 function Section3() {
     return (
         <section className={Styles.section}>
             <div className={Styles.textContent}>
-                <div className={Styles.contentWrapper}>
-                    <div className={Styles.textCol}>
-                        <h2 className={Styles.h2}>Lições Sobre os Nossos Direitos</h2>
-                        <p className={Styles.p}>
-                            A jornada através das ilhas e dos conflitos de One Piece nos ensina que direitos não são concessões benevolentes dos governantes, mas conquistas históricas arrancadas através de mobilização e resistência. Cada comunidade que recupera sua voz contra a tirania dos Dragões Celestiais demonstra que a consciência crítica e a solidariedade são as armas mais poderosas contra qualquer opressão.
-                        </p>
-                    </div>
+                <h2 className={Styles.h1}>Lições Sobre os Nossos Direitos</h2>
+                <p className={Styles.subtitulo}>
+                    A jornada através das ilhas e dos conflitos de One Piece nos ensina que direitos não são concessões benevolentes dos governantes, mas conquistas históricas arrancadas através de mobilização e resistência. Cada comunidade que recupera sua voz contra a tirania dos Dragões Celestiais demonstra que a consciência crítica e a solidariedade são as armas mais poderosas contra qualquer opressão.
+                </p>
 
-                    <div className={Styles.molduraCol}>
+                <div className={Styles.bannerContainer}>
+                    <img
+                        className={Styles.imgEscravidao}
+                        src={Misoginia}
+                        alt="Lições sobre os nossos direitos"
+                    />
+                    <div className={Styles.phoneOverlay}>
                         <div className={Styles.phoneWrapper}>
-                            <img 
-                                className={Styles.imgMoldura} 
-                                src={MolduraCelular} 
-                                alt="Moldura Celular" 
+                            <img
+                                className={Styles.imgMoldura}
+                                src={MolduraCelular}
+                                alt="Moldura Celular"
                             />
                             <div className={Styles.videoScreenArea}>
-                                <video 
+                                <video
                                     className={Styles.videoInsidePhone}
                                     src={Video3}
                                     controls
@@ -32,8 +36,6 @@ function Section3() {
                             </div>
                         </div>
                     </div>
-
-                    <div className={Styles.rightCol}></div>
                 </div>
             </div>
         </section>
